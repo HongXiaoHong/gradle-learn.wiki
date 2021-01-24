@@ -1,0 +1,1 @@
+[IDEA2019 gradle控制台输出乱码](https://blog.csdn.net/m0_38039437/article/details/104502838)
